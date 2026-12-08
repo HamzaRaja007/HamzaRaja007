@@ -1,65 +1,40 @@
-# Hi there 👋, I'm Hamza Arif
+# Hi, I'm Hamza Arif
 
-🚀 **CMS & Frontend Developer | WordPress Expert | ReactJS | JavaScript**
+**WordPress, Shopify & React Developer** · Lahore, Pakistan · Working remotely worldwide
 
-Experienced **Frontend & CMS Developer** with 4+ years of supporting clients in building impactful online presences and driving business growth.  
-I specialize in **WordPress development, frontend engineering, SEO optimization, and performance tuning**, delivering secure, scalable, and user-friendly digital solutions.  
+I build and fix online stores, business websites and web apps. For 5 years I've worked with clients in Canada, the UK, the US and Australia on WordPress, WooCommerce, Shopify and the MERN stack.
 
-💡 Passionate about combining modern technologies with best practices to create **responsive, fast, and engaging web experiences** that align with business goals.
-
----
-
-## 💻 What I Work With
-
-**Web & App Development:** WordPress, Shopify, ReactJS, Next.js,
-**Databases & Backend:** PostgreSQL, MongoDB, MySQL
-**APIs & Frameworks:** FastAPI, REST APIs, GraphQL
-**AI & Automation:** AI Agents, Zapier,
+**Open to:** remote full-time roles and freelance projects.
 
 ---
 
-## 🌟 What I’m Passionate About
+## Featured projects
 
-- Delivering **secure & optimized web solutions** with modern tech.  
-- Helping businesses grow through **SEO-driven development & UI/UX excellence**.  
-- Building **scalable CMS solutions** with WordPress and beyond.  
-- Exploring the intersection of **frontend innovation, performance, and usability**.   
+| Project | What it is | Stack | Links |
+| --- | --- | --- | --- |
+| **ProductWriter AI** | AI tool that writes SEO product titles, meta tags and descriptions from a product photo, with bulk CSV export to Shopify | React, Node.js, Express, MongoDB, Gemini API | [Live](https://hamzaraja007.github.io/productwriter-ai/) · [Code](https://github.com/HamzaRaja007/productwriter-ai) |
+| **HomeFinder** | Real estate listing site with search filters, saved homes, galleries and a mortgage calculator | React, Vite, Tailwind CSS | [Live](https://hamzaraja007.github.io/homefinder/) · [Code](https://github.com/HamzaRaja007/homefinder) |
+| **Pawsitive Finds** | Online store for an eco-friendly dog products brand, with custom products, basket and admin area | React, TypeScript | [Live](https://hamzaraja007.github.io/Pawsitive-Finds/) · [Code](https://github.com/HamzaRaja007/Pawsitive-Finds) |
+| **Atelier Noir Product Page** | Shopify-style product page with variant picker, zoom gallery, cart drawer and reviews | React, Tailwind CSS | [Live](https://hamzaraja007.github.io/shopify-hoodie-store/) · [Code](https://github.com/HamzaRaja007/shopify-hoodie-store) |
+| **Brew & Bite** | Cafe website with menu filters, WhatsApp ordering and table booking | React, Tailwind CSS | [Live](https://hamzaraja007.github.io/brew-and-bite/) · [Code](https://github.com/HamzaRaja007/brew-and-bite) |
+| **180 Skin & Aesthetics** | Booking-focused website for a London skin clinic | React | [Live](https://hamzaraja007.github.io/180-skin-aesthetics/) · [Code](https://github.com/HamzaRaja007/180-skin-aesthetics) |
 
----
+## Client work
 
-## 📌 Core Competencies
+- **My Sports Locker** ([mysportslocker.ca](https://mysportslocker.ca/)): multi-vendor collectibles marketplace in Canada. Built a custom Dokan plugin and fixed a Dokan Pro 4.x to 5.x upgrade conflict.
+- **Reality** ([realityofficial.com](https://realityofficial.com/)): Shopify store for a Pakistani fashion brand.
+- **iPropertyLink** ([ipropertylink.co.uk](https://ipropertylink.co.uk/)): WordPress site for a UK property agency.
+- More client work in my [portfolio](https://hamza-arif-portfolio-kappa.vercel.app/) (45+ websites built in total).
 
-- **Web Development**: React.js, JavaScript (ES6+), HTML5, CSS3, CMS Development  
-- **WordPress Expertise**: Theme Development, Plugin Development, Customization, Content Management  
-- **Performance Optimization**: Responsive design, speed optimization, cross-browser compatibility  
-- **SEO & Digital Optimization**: On-page SEO, content management, improving visibility & traffic  
-- **Security & Maintenance**: Website security, vulnerability assessment, malware scanning  
+## Tech stack
 
----
+**CMS & ecommerce:** WordPress, WooCommerce, Shopify (Liquid), Elementor Pro, Dokan, ACF, PHP
+**Front end:** React, TypeScript, JavaScript, Tailwind CSS, HTML, CSS
+**Back end:** Node.js, Express, MongoDB, REST APIs
+**Growth:** Technical SEO, Core Web Vitals, GA4, RankMath, Meta Ads
 
-## 🧩 Certifications & Learning
+## Contact
 
-- 🛡 **National Certified Ethical Hacking** – NIAIS Institute  
-- 🌐 **Freelancing & WordPress** – Digiskills  
-- ⚛ **MERN Stack Development** – PNY Training Center  
-- 📘 **JavaScript** – Udemy  
-- ⚡ **React.js** – Udemy  
- 
----
-
-## 🚀 Featured Projects
-
-- [**WordPress Business Themes**](https://github.com/YOUR_GITHUB_USERNAME/project1) – Custom, SEO-friendly, responsive WordPress themes for small businesses.  
-- [**React Portfolio Website**](https://github.com/YOUR_GITHUB_USERNAME/portfolio) – Personal portfolio made with React.js, Tailwind CSS, and animations.  
-- [**CMS Plugin Development**](https://github.com/YOUR_GITHUB_USERNAME/project2) – Custom WordPress plugin to extend site functionality and improve user workflows.
-
----
-
-## 🛠 Tech Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,wordpress,bootstrap,tailwind,git,github,vscode,figma" />
-</p>
----
-
-⭐ *Always open to collaborating on exciting frontend & CMS projects – let's build something amazing together!*
+- Portfolio: [hamza-arif-portfolio-kappa.vercel.app](https://hamza-arif-portfolio-kappa.vercel.app/)
+- LinkedIn: [linkedin.com/in/hamza-arif067](https://www.linkedin.com/in/hamza-arif067/)
+- Email: hamzaarif067@gmail.com
